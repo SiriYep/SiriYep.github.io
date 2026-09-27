@@ -603,7 +603,7 @@ const PublicationsTerminal: React.FC = () => {
                       
                       {/* Special Badges */}
                       {pub.specialBadges && pub.specialBadges.map((badge, i) => (
-                        badge === 'Best Paper' ? (
+                        (badge === 'Best Paper' || badge.startsWith('Best Paper (')) ? (
                           <Badge
                             key={i}
                             bg={isDark ? 'rgba(235, 203, 139, 0.14)' : 'rgba(163, 123, 44, 0.1)'}

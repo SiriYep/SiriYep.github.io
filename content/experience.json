@@ -14,6 +14,7 @@
     ]
   },
   "reviewing": [
+    { "venue": "ICLR 2027", "role": "Reviewer" },
     { "venue": "ECCV 2026", "role": "Reviewer" },
     { "venue": "ICML 2026", "role": "Reviewer" },
     { "venue": "NeurIPS 2025", "role": "Reviewer" },
@@ -37,9 +38,11 @@
       "companyUrl": "https://www.mihoyo.com/",
       "location": "Beijing & Shanghai, China",
       "category": "industry",
-      "summary": "Researching and prototyping how hierarchical reasoning-and-control mechanisms from embodied AI can be transferred to Game AI, targeting cross-scenario generalization, complex-scene reasoning, low-latency action execution, and natural, believable human-like behavior.",
+      "summary": "Researching and prototyping how hierarchical reasoning-and-control mechanisms from embodied AI can be transferred to Game AI, targeting cross-scenario generalization, complex-scene reasoning, low-latency action execution, and natural, believable human-like behavior. Built a multimodal-LLM-based tactical-commander agent framework whose fast and slow sub-agents drive game AI to outperform average human players in complex tactical gameplay.",
       "emphasis": [
         "hierarchical high-level/low-level fast-slow architecture",
+        "tactical-commander agent framework",
+        "fast and slow sub-agents",
         "data-collection standards and quality-acceptance criteria",
         "scene representation encoder",
         "evaluation environment",
@@ -47,7 +50,8 @@
       ],
       "highlights": [
         "Contributed to a hierarchical high-level/low-level fast-slow architecture: the deliberative high-level module handles semantic understanding, long-horizon planning, and complex decision-making, while the reactive low-level module supports low-latency action selection and execution, enabling the architecture to balance cross-scenario generalization, complex-scene reasoning, and runtime responsiveness.",
-        "Systematically reviewed external data samples, iterated multiple versions of data-collection standards and quality-acceptance criteria with the team, and conducted acceptance and quality checks on the initial delivered batch to establish a consistent data foundation for subsequent experiments.",
+        "Built a tactical-commander agent framework on top of multimodal large models that drives game AI models through complex tactical gameplay and outperforms average human players. Within the framework, fast and slow sub-agents are designed to handle sudden emergency-response events and long-horizon goal planning, respectively.",
+        "Systematically reviewed external data samples, iterated multiple versions of data-collection standards and quality-acceptance criteria with the team, and conducted data acceptance and quality checks to establish a consistent data foundation for subsequent experiments.",
         "Researched structured representations of game scenes and assets and developed a scene representation encoder that converts structured scene and asset information into inputs consumable by multimodal models, replacing the agent-facing RGB observation stream and exploring deployment without an additional RGB rendering pass.",
         "Set up an initial evaluation environment and validation workflow for early assessment of model behavior, action execution, and deployment feasibility across representative scenarios."
       ]
@@ -76,9 +80,12 @@
       "companyUrl": "https://www.x-humanoid.com/",
       "location": "Beijing, China",
       "category": "research",
-      "summary": "Researching pretraining and long-horizon modeling for embodied world models, spanning memory systems, World Action Models, and data infrastructure for egocentric human-hand and robot data.",
+      "summary": "Researching pretraining, long-horizon modeling, and generalization for embodied world models, spanning memory systems, agent-based and in-context-learning World Action Models, and data infrastructure for egocentric human-hand and robot data.",
       "emphasis": [
+        "agent-based World Action Model framework",
+        "in-context-learning WAM system",
         "World Action Model",
+        "zero-shot generalization",
         "embodied memory system",
         "world-model pretraining",
         "data-validation",
@@ -86,7 +93,9 @@
       ],
       "highlights": [
         "Designed an embodied memory system to mitigate temporal inconsistency and memory drift in long-horizon video generation.",
-        "Built a World Action Model on top of the memory system to improve action planning and generation consistency for long-horizon robotic tasks.",
+        "Built a World Action Model (WAM) on top of the memory system to improve action planning and generation consistency for long-horizon robotic tasks.",
+        "Contributed to an agent-based World Action Model framework that equips the WAM with zero-shot generalization capability.",
+        "Contributed to an in-context-learning WAM system: by aligning the visual representations of egocentric human-hand and robot data, the model learns to transfer manipulation capabilities from human demonstrations to robot execution.",
         "Investigated how to jointly incorporate egocentric human-hand and robot data into world-model pretraining to improve pretraining performance.",
         "Built separate data-validation and cleaning pipelines for egocentric human-hand and robot data, deeply integrating both into the company's existing data-processing workflow."
       ]

@@ -1,5 +1,28 @@
 [
   {
+    "type": "publication",
+    "badge": "Paper",
+    "count": 1,
+    "icon": "FaFileAlt",
+    "iconColor": "blue.400",
+    "title": "🎉 NeurIPS 2026",
+    "description": "Our paper Hierarchical Denoising for Multi-Step Visual Reasoning (HDR) has been accepted to the NeurIPS 2026 Main Track.",
+    "date": "Sep 2026",
+    "sortDate": "2026-09-24",
+    "links": [
+      {
+        "text": "arXiv",
+        "url": "https://arxiv.org/abs/2607.15278v1",
+        "icon": "SiArxiv"
+      },
+      {
+        "text": "Project",
+        "url": "https://hierarchical-diffusion-reasoning.github.io/",
+        "icon": "FaGlobe"
+      }
+    ]
+  },
+  {
     "type": "award",
     "badge": "Best Paper",
     "count": 1,

@@ -102,14 +102,15 @@ const PublicationCard = ({ pub }: { pub: Publication }) => {
             {pub.specialBadges && pub.specialBadges.length > 0 && (
               <HStack spacing={1.5} flexWrap="wrap">
                 {pub.specialBadges.map((badge: string) => {
-                  const isAward = AWARD_BADGES.includes(badge)
+                  const isBestPaper = badge === 'Best Paper' || badge.startsWith('Best Paper (')
+                  const isAward = isBestPaper || AWARD_BADGES.includes(badge)
                   const isFirstAuthorBadge = FIRST_AUTHOR_BADGES.includes(badge)
                   return (
                     <Text key={badge} fontSize="2xs" fontFamily="mono" letterSpacing="0.04em" px={2} py={0.5} borderRadius="6px" border="1px solid"
                       borderColor={isAward ? warmBorder : isFirstAuthorBadge ? 'accentSubtle' : 'var(--border-color)'}
                       color={isAward ? 'warm' : isFirstAuthorBadge ? 'accent' : 'textMuted'}
                       bg={isAward ? warmBg : isFirstAuthorBadge ? 'accentSubtle' : 'transparent'}
-                    >{badge === 'Best Paper' ? `🏆 ${badge}` : badge}</Text>
+                    >{isBestPaper ? `🏆 ${badge}` : badge}</Text>
                   )
                 })}
                 {pub.isCoFirst && <Text fontSize="2xs" color="textMuted" fontStyle="italic">{t('about.equalContribution')}</Text>}

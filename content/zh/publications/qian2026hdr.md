@@ -1,7 +1,7 @@
 ---
 id: qian2026hdr
 representativeRank: 3
-title: 'HDR: Hierarchical Denoising for Multi-Step Visual Reasoning and Robotic World Action Modeling'
+title: 'Hierarchical Denoising for Multi-Step Visual Reasoning'
 authors:
   - Zezhong Qian
   - Xiaowei Chi
@@ -18,17 +18,18 @@ authors:
   - Yike Guo
   - Shanghang Zhang
   - Sirui Han
-venue: RSS 2026 Embodied4Arts Workshop
-venueType: workshop
+venue: NeurIPS 2026
+venueType: conference
 year: 2026
-month: Jul
+month: Sep
 status: accepted
 links:
   paper: https://arxiv.org/pdf/2607.15278v1
   arxiv: https://arxiv.org/abs/2607.15278v1
   projectPage: https://hierarchical-diffusion-reasoning.github.io/
 specialBadges:
-  - Best Paper
+  - Main Track
+  - Best Paper (RSS 2026 Embodied4Arts Workshop)
 isFirstAuthor: false
 isCorrespondingAuthor: false
 featuredImage: /images/publications/hdr.png
