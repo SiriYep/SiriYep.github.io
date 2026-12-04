@@ -4,7 +4,7 @@ journeyPhases:
     period: 2018 - 2022
     title: 电子信息工程工学学士
     org: BUAA / 北京航空航天大学
-    description: 本科就读于 **BUAA / 北京航空航天大学**电子信息工程专业，获得信息技术学院本科生最高荣誉、电子工程学院本科生最高荣誉和优秀毕业生等荣誉。
+    description: 本科就读于 **BUAA / 北京航空航天大学**电子信息工程专业，获得北航信息大类本科生最高荣誉、电子信息工程学院本科生最高荣誉和优秀毕业生等荣誉。
     tags:
       - 电子信息工程
       - 最高荣誉
@@ -13,12 +13,12 @@ journeyPhases:
     period: 2022 - 至今
     title: 计算机应用技术博士生
     org: PKU / 北京大学
-    description: 在 **PKU / 北京大学 HMI Lab** 攻读博士学位，导师为仉尚航，研究多模态感知融合和具身智能场景中的自适应动作决策。
+    description: 在 **PKU / 北京大学 HMI Lab** 攻读博士学位，导师为仉尚航，研究具身智能场景下的多模态感知融合与自适应行动决策，关注多模态基础大模型、LLM 规模扩展、后训练自进化与 Agent Harness。
     tags:
       - 具身智能
-      - VLA
-      - 世界模型
       - VLM
+      - LLM 规模扩展
+      - 后训练自进化
   - kind: experience
     period: 2024.08 - 2025.08
     title: 具身多模态大模型研究中心研究实习生
@@ -68,8 +68,8 @@ version:
         - 完成一次性 al-folio 导入后，作为可直接编辑的 TermHub 内容维护
 ---
 
-我目前是[北京大学](https://www.pku.edu.cn/)计算机学院[视觉技术国家工程研究中心](https://idm.pku.edu.cn/)博士生，导师为[仉尚航](https://scholar.google.com/citations?user=voqw10cAAAAJ&hl=en&oi=ao)。本科毕业于[北京航空航天大学](https://www.buaa.edu.cn/)电子信息工程专业。
+我目前是[北京大学](https://www.pku.edu.cn/)计算机学院博士生，本科毕业于[北京航空航天大学](https://www.buaa.edu.cn/)电子信息工程专业。
 
 我目前在**米哈游**担任游戏 AI 算法研究员，并继续与**至简动力**和**北京人形机器人创新中心**开展科研合作。
 
-我致力于将大模型的通用能力应用于**游戏**与**具身智能**：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的**预训练规模扩展**（Scaling）习得通用表征与世界知识，再在广泛、复杂、多样的场景中以**后训练自进化**（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我在 ACM MM、NeurIPS、RSS 和 Nature Computational Science 等会议和期刊发表论文，获 Google Scholar 400+ 次引用，并担任 ICLR 2027、NeurIPS、ICML、ECCV 等会议审稿人。
+我致力于将大模型的通用能力应用于**游戏**与**具身智能**：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的**预训练规模扩展**（Scaling）习得通用表征与世界知识，再在广泛、复杂、多样的场景中以**后训练自进化**（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我在 NeurIPS、RSS、ACM MM 和 Nature Computational Science 等会议和期刊发表论文，获 Google Scholar 400+ 次引用与 RSS 2026 Embodied4Arts Workshop **最佳论文奖**，并担任 ICLR、NeurIPS、ICML、ECCV 等会议审稿人。

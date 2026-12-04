@@ -10,6 +10,7 @@
     "journey",
     "skills",
     "accomplishments",
+    "activities",
     "contact",
     "footer"
   ],
@@ -26,7 +27,7 @@
     ]
   },
   "title": "Hi, I'm Siyuan Qian",
-  "tagline": "I'm a Ph.D. candidate in the HMI Lab at Peking University, advised by Prof. Shanghang Zhang. I bring the general capabilities of large models to games and embodied AI: pretraining scaling of vision-language models (VLMs) and large language models (LLMs) on massive data mines the seeds of general intelligence, and self-evolving post-training toward recursive self-improvement (RSI) across broad, complex, and diverse scenarios unlocks their full potential, toward general-purpose game and embodied agents. My experience spans data, pretraining, post-training, and downstream adaptation, from agent harnesses for game agents to fixed-base, wheeled mobile, and whole-body mobile manipulators.",
+  "tagline": "I'm a Ph.D. candidate in the School of Computer Science, Peking University. I bring the general capabilities of large models to games and embodied AI: pretraining scaling of vision-language models (VLMs) and large language models (LLMs) on massive data mines the seeds of general intelligence, and self-evolving post-training toward recursive self-improvement (RSI) across broad, complex, and diverse scenarios unlocks their full potential, toward general-purpose game and embodied agents. My end-to-end experience spans data, pretraining, post-training, and downstream adaptation: data validation, cleaning, and labeling pipelines; game and embodied VLM/VLA pretraining; SFT, RL, and self-play post-training; and adaptation to game agents via agent harnesses and to fixed-base, wheeled mobile, and whole-body mobile manipulators. My publications at NeurIPS, RSS, ACM MM, and Nature Computational Science have received 400+ Google Scholar citations and a Best Paper Award at the RSS 2026 Embodied4Arts Workshop; I review for ICLR, NeurIPS, ICML, and ECCV.",
   "scaleHighlights": {
     "label": "Training & data scale",
     "stats": [
@@ -76,6 +77,60 @@
         "models": [
           "810E",
           "M890P"
+        ]
+      }
+    ]
+  },
+  "activities": {
+    "title": "Beyond Research",
+    "groups": [
+      {
+        "id": "leadership",
+        "icon": "leadership",
+        "label": "Student Leadership",
+        "items": [
+          {
+            "role": "Class Monitor & Youth League Secretary",
+            "org": "PKU National Engineering Research Center of Visual Technology"
+          },
+          {
+            "role": "Class Monitor",
+            "org": "Beihang School of Electronic Information Engineering"
+          },
+          {
+            "role": "Academic Affairs Representative",
+            "org": "Beihang Information Science Division"
+          }
+        ]
+      },
+      {
+        "id": "badminton",
+        "icon": "badminton",
+        "label": "Badminton",
+        "items": [
+          {
+            "role": "Team Member",
+            "org": "PKU School of Computer Science Badminton Team"
+          },
+          {
+            "role": "Former Captain",
+            "org": "Beihang School of Electronic Information Engineering Badminton Team"
+          }
+        ]
+      },
+      {
+        "id": "photography",
+        "icon": "photography",
+        "label": "Photography",
+        "items": [
+          {
+            "role": "Former Student Journalist",
+            "org": "Beihang Party Committee Publicity Department"
+          },
+          {
+            "role": "Officer",
+            "org": "Beihang Photography Association"
+          }
         ]
       }
     ]

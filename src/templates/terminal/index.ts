@@ -27,6 +27,7 @@ import SelectedPublicationsSection from '../../components/sections/SelectedPubli
 import TalksSection from '../../components/sections/TalksSection'
 import TeachingSection from '../../components/sections/TeachingSection'
 import ContactSection from '../../components/sections/ContactSection'
+import ActivitiesSection from '../../components/sections/ActivitiesSection'
 
 const terminalTemplate: TemplateConfig = {
   id: 'terminal',
@@ -49,6 +50,7 @@ const terminalTemplate: TemplateConfig = {
     footer: Footer,
     newsDisplay: NewsTimeline,
     accomplishments: AccomplishmentsTerminal,
+    activities: ActivitiesSection,
     bio: BioSection,
     skills: SkillsSection,
     journey: JourneySection,

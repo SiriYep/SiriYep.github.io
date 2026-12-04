@@ -136,7 +136,7 @@
       "category": "industry",
       "summary": "Conducted research in the Joint Lab (Simplexity Robotics & PKU) on VLA deployment in real mobile manipulation scenarios, spanning task understanding, action generation, execution feedback, and robot-system deployment.",
       "emphasis": [
-        "Human-in-the-Loop reinforcement learning",
+        "Human-in-the-Loop RL post-training",
         "latent-space reasoning",
         "Galaxea R1 Lite",
         "Franka Emika Panda",
@@ -148,7 +148,7 @@
       "highlights": [
         "Systematically optimized whole-body control and mobile-manipulation coupling within a fast-slow dual-system architecture centered on latent-space reasoning, improving the stability and consistency of action generation under complex motion states.",
         "Explored robot proprioception modeling by integrating joint-torque and other physical-state signals.",
-        "Introduced Human-in-the-Loop reinforcement learning with online human feedback to improve real-world adaptability and robustness.",
+        "Introduced Human-in-the-Loop RL post-training with online human feedback to continually improve real-robot policies, strengthening real-world adaptability and robustness.",
         "Contributed substantially to the end-to-end design and iteration of two generations of lightweight egocentric hand-data collection gloves. Both generations used a ZED 2i for the primary ego view and dual wrist-mounted Insta360 GO 3S cameras, with a companion Unity application for capture visualization and three-camera timestamp synchronization.",
         "For Gen 1, used magnetic localization for wrist-pose estimation and a multi-IMU configuration for finger-joint capture, completing the first integrated glove and data-collection system.",
         "For Gen 2, replaced magnetic wrist localization with SLAM and reduced the IMU count; motion retargeting and rigorous accuracy validation preserved finger-joint localization accuracy while significantly lowering hardware cost and mitigating wrist-tracker dropouts in challenging positions and orientations.",

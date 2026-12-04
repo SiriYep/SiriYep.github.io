@@ -34,6 +34,7 @@ export interface NewsDisplaySlotProps {
 }
 
 export interface AccomplishmentsSlotProps {}
+export interface ActivitiesSlotProps {}
 export interface BioSlotProps {}
 export interface SkillsSlotProps {}
 export interface JourneySlotProps {}
@@ -51,6 +52,7 @@ export interface ComponentSlots {
   footer: React.ComponentType<FooterSlotProps>
   newsDisplay: React.ComponentType<NewsDisplaySlotProps>
   accomplishments: React.ComponentType<AccomplishmentsSlotProps>
+  activities: React.ComponentType<ActivitiesSlotProps>
   bio: React.ComponentType<BioSlotProps>
   skills: React.ComponentType<SkillsSlotProps>
   journey: React.ComponentType<JourneySlotProps>
@@ -78,6 +80,7 @@ export const DEFAULT_SECTIONS: SlotName[] = [
   'talks',
   'teaching',
   'accomplishments',
+  'activities',
   'contact',
   'footer',
 ]
@@ -86,5 +89,5 @@ export const DEFAULT_SECTIONS: SlotName[] = [
 export const SECTION_SLOTS: SlotName[] = [
   'hero', 'bio', 'skills', 'newsDisplay', 'selectedPublications',
   'journey', 'mentorship', 'talks', 'teaching', 'accomplishments',
-  'contact', 'footer',
+  'activities', 'contact', 'footer',
 ]

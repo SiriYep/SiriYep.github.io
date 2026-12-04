@@ -33,6 +33,7 @@ function About() {
   const Talks = useSlot('talks')
   const Teaching = useSlot('teaching')
   const Accomplishments = useSlot('accomplishments')
+  const Activities = useSlot('activities')
   const Contact = useSlot('contact')
 
   const renderSection = (sectionId: string, index: number) => {
@@ -92,6 +93,8 @@ function About() {
         return <Teaching key={key} />
       case 'accomplishments':
         return <Accomplishments key={key} />
+      case 'activities':
+        return <Activities key={key} />
       case 'contact':
         return <Contact key={key} />
       default:

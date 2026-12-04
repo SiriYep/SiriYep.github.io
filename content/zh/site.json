@@ -10,6 +10,7 @@
     "journey",
     "skills",
     "accomplishments",
+    "activities",
     "contact",
     "footer"
   ],
@@ -26,7 +27,7 @@
     ]
   },
   "title": "你好，我是 Siyuan Qian",
-  "tagline": "我是北京大学 HMI Lab 的博士生，导师为仉尚航教授。我致力于将大模型的通用能力应用于游戏与具身智能：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的预训练规模扩展（Scaling）习得通用表征与世界知识，再在广泛、复杂、多样的场景中以后训练自进化（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我的经验覆盖数据、预训练、后训练与下游适配全链路，下游场景包括基于 Agent Harness 的游戏智能体，以及固定本体、轮式移动操作与全身控制移动操作机器人。",
+  "tagline": "我是北京大学计算机学院博士生，致力于将大模型的通用能力应用于游戏与具身智能：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的预训练规模扩展（Scaling）习得通用表征与世界知识，再在广泛、复杂、多样的场景中以后训练自进化（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我具备数据、预训练、后训练与下游适配的全链路经验：数据验证、清洗与打标流水线，游戏与具身 VLM/VLA 预训练，SFT、强化学习与自博弈后训练，以及 Agent Harness 游戏智能体与固定本体、轮式移动操作、全身控制移动操作等具身适配。已在 NeurIPS、RSS、ACM MM 与 Nature Computational Science 发表工作，获 Google Scholar 400+ 次引用，并获 RSS 2026 Embodied4Arts Workshop 最佳论文奖；担任 ICLR、NeurIPS、ICML、ECCV 等会议审稿人。",
   "scaleHighlights": {
     "label": "训练与数据规模",
     "stats": [
@@ -76,6 +77,60 @@
         "models": [
           "810E",
           "M890P"
+        ]
+      }
+    ]
+  },
+  "activities": {
+    "title": "科研之外",
+    "groups": [
+      {
+        "id": "leadership",
+        "icon": "leadership",
+        "label": "学生工作",
+        "items": [
+          {
+            "role": "班长、团支书",
+            "org": "北京大学视频与视觉技术国家工程研究中心"
+          },
+          {
+            "role": "班长",
+            "org": "北京航空航天大学电子信息工程学院"
+          },
+          {
+            "role": "学习委员",
+            "org": "北京航空航天大学信息大类"
+          }
+        ]
+      },
+      {
+        "id": "badminton",
+        "icon": "badminton",
+        "label": "羽毛球",
+        "items": [
+          {
+            "role": "院队队员",
+            "org": "北京大学计算机学院羽毛球队"
+          },
+          {
+            "role": "曾任队长",
+            "org": "北京航空航天大学电子信息工程学院羽毛球队"
+          }
+        ]
+      },
+      {
+        "id": "photography",
+        "icon": "photography",
+        "label": "摄影",
+        "items": [
+          {
+            "role": "曾任学生记者",
+            "org": "北京航空航天大学党委宣传部"
+          },
+          {
+            "role": "干事",
+            "org": "北京航空航天大学摄影协会"
+          }
         ]
       }
     ]
