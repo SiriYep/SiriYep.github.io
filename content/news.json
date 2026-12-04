@@ -5,6 +5,29 @@
     "count": 1,
     "icon": "FaFileAlt",
     "iconColor": "blue.400",
+    "title": "📄 LAW on arXiv",
+    "description": "Released our paper LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence on arXiv.",
+    "date": "Oct 2026",
+    "sortDate": "2026-10-16",
+    "links": [
+      {
+        "text": "arXiv",
+        "url": "https://arxiv.org/abs/2610.23334",
+        "icon": "SiArxiv"
+      },
+      {
+        "text": "PDF",
+        "url": "https://arxiv.org/pdf/2610.23334",
+        "icon": "FaFileAlt"
+      }
+    ]
+  },
+  {
+    "type": "publication",
+    "badge": "Paper",
+    "count": 1,
+    "icon": "FaFileAlt",
+    "iconColor": "blue.400",
     "title": "🎉 NeurIPS 2026",
     "description": "Our paper Hierarchical Denoising for Multi-Step Visual Reasoning (HDR) has been accepted to the NeurIPS 2026 Main Track.",
     "date": "Sep 2026",
@@ -19,6 +42,29 @@
         "text": "Project",
         "url": "https://hierarchical-diffusion-reasoning.github.io/",
         "icon": "FaGlobe"
+      }
+    ]
+  },
+  {
+    "type": "publication",
+    "badge": "Paper",
+    "count": 1,
+    "icon": "FaFileAlt",
+    "iconColor": "blue.400",
+    "title": "📄 WorldEcho & WorldSync on arXiv",
+    "description": "Released our paper Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning on arXiv.",
+    "date": "Aug 2026",
+    "sortDate": "2026-08-25",
+    "links": [
+      {
+        "text": "arXiv",
+        "url": "https://arxiv.org/abs/2608.24885",
+        "icon": "SiArxiv"
+      },
+      {
+        "text": "PDF",
+        "url": "https://arxiv.org/pdf/2608.24885",
+        "icon": "FaFileAlt"
       }
     ]
   },

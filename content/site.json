@@ -26,21 +26,118 @@
     ]
   },
   "title": "Hi, I'm Siyuan Qian",
-  "tagline": "I'm a Ph.D. candidate in the HMI Lab at Peking University, advised by Prof. Shanghang Zhang. Rooted in embodied AI, my research explores generalizable multimodal agents that perceive, reason, and act in complex physical and virtual environments. I am particularly interested in vision-language-action (VLA) models, world models, and hierarchical agent architectures for long-horizon decision-making, with applications spanning real-world mobile manipulation, multi-stage robotic tasks, and game AI.",
+  "tagline": "I'm a Ph.D. candidate in the HMI Lab at Peking University, advised by Prof. Shanghang Zhang. I bring the general capabilities of large models to games and embodied AI: pretraining scaling of vision-language models (VLMs) and large language models (LLMs) on massive data mines the seeds of general intelligence, and self-evolving post-training toward recursive self-improvement (RSI) across broad, complex, and diverse scenarios unlocks their full potential, toward general-purpose game and embodied agents. My experience spans data, pretraining, post-training, and downstream adaptation, from agent harnesses for game agents to fixed-base, wheeled mobile, and whole-body mobile manipulators.",
   "avatar": "My_Photo.jpg",
   "terminal": {
     "username": "siriyep",
     "rotatingSubtitles": [
-      "research embodied AI",
+      "scale VLMs and LLMs",
+      "build self-evolving agents",
+      "build agent harnesses",
       "research Game AI",
-      "build VLA systems",
-      "work with real robots",
+      "research embodied AI",
+      "build data pipelines",
       "study world models",
-      "explore VLM reasoning",
-      "bridge research and deployment",
-      "model long-horizon actions"
+      "work with real robots"
     ],
     "skills": [
+      {
+        "id": "pretraining-scaling",
+        "name": "Pretraining Scaling",
+        "description": "Scaling VLM/VLA pretraining on massive data for games and embodied AI, from 27B-parameter game models on 500+ GPUs to embodied training on 1,000+ GPUs.",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "27B-parameter game VLM/VLA pretraining on 500+ GPUs."
+          },
+          {
+            "kind": "experience",
+            "ref": "baai",
+            "note": "Co-built the RoboBrain 1.0/2.0 embodied multimodal foundation models."
+          }
+        ]
+      },
+      {
+        "id": "self-evolving-post-training",
+        "name": "Self-Evolving Post-Training (RSI)",
+        "description": "SFT, reinforcement learning, and self-play post-training that keep improving models on target tasks, toward recursive self-improvement.",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "Game-specific SFT then RL: VLMs drive single-agent bots and LLMs drive multi-agent bots, improved through self-play."
+          },
+          {
+            "kind": "publication",
+            "ref": "chen2026lastr1",
+            "note": "LAPO RL post-training that jointly optimizes latent reasoning and actions."
+          }
+        ]
+      },
+      {
+        "id": "agent-harness",
+        "name": "Agent Harnesses",
+        "description": "Harnesses that turn multimodal foundation models and LLMs into capable game agents, with fast-slow sub-agents and Jev-based decision models.",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "Tactical-commander harness that beats average human players, plus a Jev-based decision model and harness."
+          },
+          {
+            "kind": "project",
+            "ref": "camel",
+            "note": "RoboTwin agent tools and prompting workflows for the CAMEL LLM multi-agent framework."
+          }
+        ]
+      },
+      {
+        "id": "data-engineering",
+        "name": "Data Engineering",
+        "description": "Validation, cleaning, and labeling pipelines at scale: 1,000 hours of game vision-language-action data and 5,000+ hours of embodied data.",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "Segmentation, labeling, temporal alignment, and action screening of game data."
+          },
+          {
+            "kind": "experience",
+            "ref": "x-humanoid",
+            "note": "Validation and cleaning pipelines for egocentric human-hand and robot data."
+          }
+        ]
+      },
+      {
+        "id": "game-ai",
+        "name": "Game AI",
+        "description": "Game agents built on multimodal foundation models and LLMs, from pretraining and post-training to agent harnesses.",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "Game VLM/VLA pretraining, SFT/RL post-training, and agent harnesses."
+          }
+        ]
+      },
+      {
+        "id": "vlm",
+        "name": "Vision-Language Models",
+        "description": "Multimodal perception and reasoning over images, videos, and language instructions.",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "baai",
+            "note": "RoboBrain multimodal understanding and long-chain reasoning."
+          },
+          {
+            "kind": "publication",
+            "ref": "ge2023cot",
+            "note": "Chain-of-thought prompt tuning for vision-language models."
+          }
+        ]
+      },
       {
         "id": "embodied-ai",
         "name": "Embodied AI",
@@ -89,23 +186,6 @@
             "kind": "project",
             "ref": "awesome-world-models",
             "note": "Maintaining a structured index of world-model research."
-          }
-        ]
-      },
-      {
-        "id": "vlm",
-        "name": "Vision-Language Models",
-        "description": "Multimodal perception and reasoning over images, videos, and language instructions.",
-        "evidence": [
-          {
-            "kind": "experience",
-            "ref": "baai",
-            "note": "RoboBrain multimodal understanding and long-chain reasoning."
-          },
-          {
-            "kind": "publication",
-            "ref": "ge2023cot",
-            "note": "Chain-of-thought prompt tuning for vision-language models."
           }
         ]
       },
@@ -169,18 +249,6 @@
             "kind": "experience",
             "ref": "simplexity",
             "note": "Co-designed two generations of sensorized gloves with multi-camera synchronization, Unity capture software, and motion retargeting."
-          }
-        ]
-      },
-      {
-        "id": "game-ai",
-        "name": "Game AI",
-        "description": "Research on AI methods and systems for games.",
-        "evidence": [
-          {
-            "kind": "experience",
-            "ref": "mihoyo",
-            "note": "Current Game AI research internship."
           }
         ]
       },

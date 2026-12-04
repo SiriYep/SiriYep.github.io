@@ -53,10 +53,12 @@ journeyPhases:
     period: 2026.07 - 至今
     title: 游戏 AI 算法研究员
     org: 米哈游
-    description: 目前在米哈游担任**游戏 AI 算法研究员**。
+    description: 目前在米哈游担任**游戏 AI 算法研究员**，开展**游戏 VLM/VLA 预训练**、**SFT 与强化学习后训练**，并构建驱动游戏智能体超越普通人类玩家的 **Agent Harness**。
     tags:
       - 游戏 AI
-      - 研究实习
+      - VLM/VLA 预训练
+      - 强化学习后训练
+      - Agent Harness
 version:
   current: v1.0.0
   history:
@@ -70,4 +72,4 @@ version:
 
 我目前在**米哈游**担任游戏 AI 算法研究员，并继续与**至简动力**和**北京人形机器人创新中心**开展科研合作。
 
-我的研究围绕**具身智能**展开，兴趣包括**视觉-语言-动作模型（VLA）**和**世界模型**。我专注于长程机器人任务，特别是移动操作和复杂多阶段操作场景。我在 ACM MM、NeurIPS、RSS 和 Nature Computational Science 等会议和期刊发表论文，并担任 ICLR 2027、NeurIPS、ICML、ECCV 等会议审稿人。
+我致力于将大模型的通用能力应用于**游戏**与**具身智能**：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的**预训练规模扩展**（Scaling）挖掘通用智能的种子，再在广泛、复杂、多样的场景中以**后训练自进化**（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我在 ACM MM、NeurIPS、RSS 和 Nature Computational Science 等会议和期刊发表论文，获 Google Scholar 400+ 次引用，并担任 ICLR 2027、NeurIPS、ICML、ECCV 等会议审稿人。

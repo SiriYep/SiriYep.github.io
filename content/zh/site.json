@@ -26,21 +26,118 @@
     ]
   },
   "title": "你好，我是 Siyuan Qian",
-  "tagline": "我是北京大学 HMI Lab 的博士生，导师为仉尚航教授。我的研究方向以具身智能为基础，聚焦具备泛化能力的多模态智能体，探索其在复杂物理与虚拟环境中的感知、推理与行动能力。我的研究重点包括视觉-语言-动作模型（VLA）、世界模型，以及面向长程决策的分层推理与控制架构；相关研究场景涵盖真实世界移动操作、复杂多阶段机器人任务与游戏 AI。",
+  "tagline": "我是北京大学 HMI Lab 的博士生，导师为仉尚航教授。我致力于将大模型的通用能力应用于游戏与具身智能：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的预训练规模扩展（Scaling）挖掘通用智能的种子，再在广泛、复杂、多样的场景中以后训练自进化（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我的经验覆盖数据、预训练、后训练与下游适配全链路，下游场景包括基于 Agent Harness 的游戏智能体，以及固定本体、轮式移动操作与全身控制移动操作机器人。",
   "avatar": "My_Photo.jpg",
   "terminal": {
     "username": "siriyep",
     "rotatingSubtitles": [
-      "研究具身智能",
+      "扩展 VLM 与 LLM 规模",
+      "构建自进化智能体",
+      "构建 Agent Harness",
       "研究游戏 AI",
-      "构建 VLA 系统",
-      "部署真实机器人",
+      "研究具身智能",
+      "搭建数据流水线",
       "探索世界模型",
-      "研究 VLM 推理",
-      "连接研究与落地",
-      "建模长程动作"
+      "部署真实机器人"
     ],
     "skills": [
+      {
+        "id": "pretraining-scaling",
+        "name": "预训练规模扩展（Scaling）",
+        "description": "面向游戏与具身智能，在海量数据上开展 VLM/VLA 预训练规模扩展：游戏侧 27B 参数模型、500+ 卡，具身侧训练规模达 1000+ 卡。",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "开展 27B 参数游戏 VLM/VLA 预训练，训练规模 500+ 卡。"
+          },
+          {
+            "kind": "experience",
+            "ref": "baai",
+            "note": "共同建设具身多模态基础大模型 RoboBrain 1.0/2.0。"
+          }
+        ]
+      },
+      {
+        "id": "self-evolving-post-training",
+        "name": "后训练自进化（RSI）",
+        "description": "通过 SFT、强化学习与自博弈后训练，持续提升模型在具体任务中的表现，迈向递归式自我改进。",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "在具体游戏中依次开展 SFT 与强化学习后训练：VLM 驱动单体 Bot、LLM 驱动群体 Bot，并通过自博弈持续提升。"
+          },
+          {
+            "kind": "publication",
+            "ref": "chen2026lastr1",
+            "note": "LAPO 强化学习后训练，联合优化 latent 推理与动作生成。"
+          }
+        ]
+      },
+      {
+        "id": "agent-harness",
+        "name": "Agent Harness",
+        "description": "以 Harness 将多模态基础大模型与大语言模型转化为高水平游戏智能体，涵盖快慢子 Agent 与基于 Jev 的决策模型。",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "“战术指挥官”Agent Harness 超越普通人类玩家，并研发基于 Jev 的决策模型及其适配 Harness。"
+          },
+          {
+            "kind": "project",
+            "ref": "camel",
+            "note": "为 LLM 多智能体框架 CAMEL 贡献面向 RoboTwin 的具身智能体工具与提示流程。"
+          }
+        ]
+      },
+      {
+        "id": "data-engineering",
+        "name": "数据工程",
+        "description": "大规模数据验证、清洗与打标流水线：清洗 1000 小时游戏视觉-语言-动作数据与 5000+ 小时具身数据。",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "完成游戏数据的分片、打标、时间对齐与动作筛查。"
+          },
+          {
+            "kind": "experience",
+            "ref": "x-humanoid",
+            "note": "为第一视角人手数据与机器人数据分别搭建验证与清洗流水线。"
+          }
+        ]
+      },
+      {
+        "id": "game-ai",
+        "name": "游戏 AI",
+        "description": "基于多模态基础大模型与大语言模型构建游戏智能体，覆盖预训练、后训练与 Agent Harness。",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "mihoyo",
+            "note": "游戏 VLM/VLA 预训练、SFT 与强化学习后训练，以及 Agent Harness。"
+          }
+        ]
+      },
+      {
+        "id": "vlm",
+        "name": "视觉语言模型",
+        "description": "围绕图像、视频与语言指令的多模态感知和推理。",
+        "evidence": [
+          {
+            "kind": "experience",
+            "ref": "baai",
+            "note": "RoboBrain 多模态理解与长链推理。"
+          },
+          {
+            "kind": "publication",
+            "ref": "ge2023cot",
+            "note": "视觉语言模型的思维链提示调优。"
+          }
+        ]
+      },
       {
         "id": "embodied-ai",
         "name": "具身智能",
@@ -89,23 +186,6 @@
             "kind": "project",
             "ref": "awesome-world-models",
             "note": "持续维护结构化的世界模型研究索引。"
-          }
-        ]
-      },
-      {
-        "id": "vlm",
-        "name": "视觉语言模型",
-        "description": "围绕图像、视频与语言指令的多模态感知和推理。",
-        "evidence": [
-          {
-            "kind": "experience",
-            "ref": "baai",
-            "note": "RoboBrain 多模态理解与长链推理。"
-          },
-          {
-            "kind": "publication",
-            "ref": "ge2023cot",
-            "note": "视觉语言模型的思维链提示调优。"
           }
         ]
       },
@@ -169,18 +249,6 @@
             "kind": "experience",
             "ref": "simplexity",
             "note": "参与两代人手数据采集手套设计，涵盖传感器集成、多相机同步、Unity 数采软件与动作重定向。"
-          }
-        ]
-      },
-      {
-        "id": "game-ai",
-        "name": "游戏 AI",
-        "description": "面向游戏场景的 AI 方法与系统研究。",
-        "evidence": [
-          {
-            "kind": "experience",
-            "ref": "mihoyo",
-            "note": "当前游戏 AI 研究实习。"
           }
         ]
       },

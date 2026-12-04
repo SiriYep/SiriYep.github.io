@@ -53,10 +53,12 @@ journeyPhases:
     period: Jul 2026 - Present
     title: Game AI Research Intern
     org: miHoYo
-    description: Working as a **Game AI Research Intern** at miHoYo.
+    description: Working as a **Game AI Research Intern** at miHoYo on **game VLM/VLA pretraining**, **SFT and RL post-training** with self-play, and **agent harnesses** that drive game agents beyond average human players.
     tags:
       - Game AI
-      - Research Internship
+      - VLM/VLA Pretraining
+      - RL Post-Training
+      - Agent Harness
 version:
   current: v1.0.0
   history:
@@ -70,4 +72,4 @@ I am currently a Ph.D. candidate at the [National Engineering Research Center of
 
 I am currently a **Game AI Research Intern at miHoYo**, while continuing research collaborations with **Simplexity Robotics** and the **Beijing Innovation Center of Humanoid Robotics**.
 
-My research centers on **Embodied AI**, with interests in **Vision-Language-Action Models (VLA)** and **World Models**. I focus on long-horizon robotic tasks, particularly in mobile manipulation and complex multi-stage manipulation. I have published papers at top-tier venues including **ACM MM**, **NeurIPS**, **RSS**, and **Nature Computational Science**, and serve as a reviewer for conferences such as ICLR 2027, NeurIPS, ICML and ECCV.
+My research brings the general capabilities of large models to **games** and **embodied AI**. I aim to mine the seeds of general intelligence through **pretraining scaling** of vision-language models (VLMs) and large language models (LLMs) on massive data, and to unlock their potential through **self-evolving post-training** toward recursive self-improvement (RSI) across broad, complex, and diverse scenarios, building general-purpose game and embodied agents. I have published papers at top-tier venues including **ACM MM**, **NeurIPS**, **RSS**, and **Nature Computational Science**, received 400+ Google Scholar citations, and serve as a reviewer for conferences such as ICLR 2027, NeurIPS, ICML and ECCV.
