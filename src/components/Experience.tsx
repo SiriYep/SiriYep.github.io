@@ -24,6 +24,7 @@ import { highlightSemanticTerms } from '../utils/highlightData'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import { terminalPalette } from '@/config/theme'
 import { withBase } from '@/utils/asset'
+import { formatCalendarMonth } from '@/utils/calendarDate'
 import InstitutionLogo from './InstitutionLogo'
 
 /* ── Keyframes ─────────────────────────────────────────────────── */
@@ -57,9 +58,7 @@ const resolveIconSrc = (src: string) => (
 const fmtDateFn = (v: string | undefined, presentLabel: string, lang: string) => {
   if (!v) return presentLabel
   if (v.toLowerCase() === 'present') return presentLabel
-  const d = new Date(v)
-  if (Number.isNaN(d.getTime())) return v
-  return d.toLocaleDateString(lang === 'zh' ? 'zh-CN' : 'en-US', { month: 'short', year: 'numeric' })
+  return formatCalendarMonth(v, lang === 'zh' ? 'zh-CN' : 'en-US') ?? v
 }
 
 const isOngoing = (end?: string) => !end || end.toLowerCase() === 'present'

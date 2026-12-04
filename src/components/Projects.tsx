@@ -18,6 +18,7 @@ import { withBase } from '@/utils/asset'
 import { highlightData } from '@/utils/highlightData'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import { useGitHubStars } from '@/hooks/useGitHubStars'
+import { calendarYear, formatCalendarMonth } from '@/utils/calendarDate'
 import { buildCategoryThemes, terminalPalette, type CatTheme } from '@/config/theme'
 
 /* ── Keyframes ─────────────────────────────────────────────────── */
@@ -87,13 +88,11 @@ const linkIcon = (url: string): IconType => {
 
 const fmtDate = (v?: string) => {
   if (!v) return '—'
-  const d = new Date(v)
-  return Number.isNaN(d.getTime()) ? '—' : d.toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
+  return formatCalendarMonth(v, 'en-US') ?? '—'
 }
 const getYear = (v?: string) => {
   if (!v) return 'Unknown'
-  const d = new Date(v)
-  return Number.isNaN(d.getTime()) ? 'Unknown' : String(d.getFullYear())
+  return calendarYear(v) ?? 'Unknown'
 }
 
 /* ── Flow Node (About-page design language) ──────────────────── */

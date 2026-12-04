@@ -33,6 +33,7 @@ links:
   arxiv: https://arxiv.org/abs/2610.23334
 isFirstAuthor: false
 isCorrespondingAuthor: false
+featuredImage: /images/publications/law.png
 ---
 
 我们提出 LAW，一个闭环 VLM–WAM 框架，以语义子任务进度统一语言推理、动作生成与世界建模，并结合 Mixture-of-Transformer Experts、双流分层视觉记忆与子任务局部价值学习。LAW 在 50 项 RoboTwin 任务上取得 94.21% 平均成功率（换用 OpenWAM-α 主干后达 95.56%），并在三项长程真机任务上达到 65% 平均成功率。

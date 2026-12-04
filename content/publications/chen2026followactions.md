@@ -26,6 +26,7 @@ links:
   arxiv: https://arxiv.org/abs/2608.24885
 isFirstAuthor: false
 isCorrespondingAuthor: false
+featuredImage: /images/publications/worldsync.png
 ---
 
 We introduce WorldEcho, which evaluates whether action-conditioned world models follow actions beyond expert demonstrations through visual integrity and SE(3) end-effector trajectory alignment, revealing failures on off-expert trajectories. We further propose WorldSync, which broadens action coverage, grounds video representations in action-induced robot dynamics with an Action-Forcing Expert, and aligns action-intervention effects, reducing integrity-gated error on RoboTwin and raising policy success in simulation and on real robots.

@@ -49,7 +49,8 @@ const formatDate = (dateString: string = "", language = "en"): string => {
   const locale = language.startsWith('zh') ? 'zh-CN' : 'en-US';
   const formatter = new Intl.DateTimeFormat(locale, {
     year: 'numeric',
-    month: 'long'
+    month: 'long',
+    timeZone: 'UTC'
   });
 
   if (parts.length === 2 && months[parts[0]]) {

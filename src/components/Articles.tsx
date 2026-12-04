@@ -13,6 +13,7 @@ import { useTranslation } from 'react-i18next'
 import type { ProjectItem } from '../types'
 import { highlightData } from '../utils/highlightData'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
+import { calendarYear, formatCalendarMonth } from '@/utils/calendarDate'
 import { articleCategoryColors, terminalPalette } from '@/config/theme'
 
 /* ── Keyframes ─────────────────────────────────────────────────── */
@@ -37,14 +38,12 @@ const linkIcon = (url: string): IconType => {
 
 const fmtDate = (v?: string) => {
   if (!v) return ''
-  const d = new Date(v)
-  if (Number.isNaN(d.getTime())) return ''
-  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
+  return formatCalendarMonth(v, 'en-US') ?? ''
 }
 
 const getYear = (v?: string) => {
   if (!v) return ''
-  return new Date(v).getFullYear().toString()
+  return calendarYear(v) ?? ''
 }
 
 /** Known article-type tags — first match becomes the type label */
