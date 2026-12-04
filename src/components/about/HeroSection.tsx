@@ -7,6 +7,7 @@ import { useTranslation } from 'react-i18next'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import { cvEntries } from '@/generated/cv-manifest'
 import InstitutionLogo from '../InstitutionLogo'
+import ScaleHighlights, { type ScaleHighlightsData } from './ScaleHighlights'
 
 const MotionBox = motion(Box)
 const MotionText = motion(Text)
@@ -171,6 +172,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
     href: (siteConfig.social as Record<string, string>)[item.platform] ?? '',
   }))
   const isZh = i18n.language.startsWith('zh')
+  const scaleHighlights = (siteConfig as { scaleHighlights?: ScaleHighlightsData }).scaleHighlights
   const cvUpdatedLabel = isZh ? '最新更新' : 'Last updated'
   const getCvLabel = (lang: string) => {
     if (isZh) return lang === 'zh' ? '中文简历' : '英文简历'
@@ -260,8 +262,8 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
       <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
         <Grid
           templateAreas={{
-            base: '"intro" "avatar" "status" "contact"',
-            lg: '"intro avatar" "status avatar" "contact avatar"',
+            base: '"intro" "avatar" "scale" "status" "contact"',
+            lg: '"intro avatar" "scale avatar" "status avatar" "contact avatar"',
           }}
           templateColumns={{ base: 'minmax(0, 1fr)', lg: 'minmax(0, 1fr) auto' }}
           columnGap={6}
@@ -387,6 +389,12 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
             </HStack>
           </VStack>
           </GridItem>
+
+          {scaleHighlights && (
+            <GridItem gridArea="scale" minW={0}>
+              <ScaleHighlights data={scaleHighlights} accentGradient={nameGradient} isZh={isZh} />
+            </GridItem>
+          )}
 
           {(research.length > 0 || education.length > 0) && (
             <GridItem gridArea="status" minW={0}>

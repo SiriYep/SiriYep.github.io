@@ -27,6 +27,59 @@
   },
   "title": "Hi, I'm Siyuan Qian",
   "tagline": "I'm a Ph.D. candidate in the HMI Lab at Peking University, advised by Prof. Shanghang Zhang. I bring the general capabilities of large models to games and embodied AI: pretraining scaling of vision-language models (VLMs) and large language models (LLMs) on massive data mines the seeds of general intelligence, and self-evolving post-training toward recursive self-improvement (RSI) across broad, complex, and diverse scenarios unlocks their full potential, toward general-purpose game and embodied agents. My experience spans data, pretraining, post-training, and downstream adaptation, from agent harnesses for game agents to fixed-base, wheeled mobile, and whole-body mobile manipulators.",
+  "scaleHighlights": {
+    "label": "Training & data scale",
+    "stats": [
+      {
+        "value": "500+",
+        "unit": "GPUs",
+        "label": "27B game VLM/VLA pretraining"
+      },
+      {
+        "value": "1,000+",
+        "unit": "GPUs",
+        "label": "Embodied model training"
+      },
+      {
+        "value": "1,000",
+        "unit": "hours",
+        "label": "Game VLA data cleaned"
+      },
+      {
+        "value": "5,000+",
+        "unit": "hours",
+        "label": "Embodied data cleaned"
+      }
+    ],
+    "computeLabel": "Trained on",
+    "compute": [
+      {
+        "vendor": "NVIDIA",
+        "models": [
+          "B200",
+          "H200",
+          "H100",
+          "H800",
+          "H20",
+          "A100",
+          "A800"
+        ]
+      },
+      {
+        "vendor": "Huawei Ascend",
+        "models": [
+          "950DT"
+        ]
+      },
+      {
+        "vendor": "T-Head Zhenwu",
+        "models": [
+          "810E",
+          "M890P"
+        ]
+      }
+    ]
+  },
   "avatar": "My_Photo.jpg",
   "terminal": {
     "username": "siriyep",
@@ -251,6 +304,11 @@
             "note": "Co-designed two generations of sensorized gloves with multi-camera synchronization, Unity capture software, and motion retargeting."
           }
         ]
+      },
+      {
+        "id": "unreal-engine",
+        "name": "Unreal Engine",
+        "description": "Core game-engine tooling for game environments and game-agent development."
       },
       {
         "id": "pytorch",

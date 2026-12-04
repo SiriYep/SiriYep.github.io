@@ -88,7 +88,7 @@
       "companyUrl": "https://www.x-humanoid.com/",
       "location": "Beijing, China",
       "category": "research",
-      "summary": "Researching pretraining, long-horizon modeling, and generalization for embodied world models, spanning memory systems, agent-based and in-context-learning World Action Models, and data infrastructure for egocentric human-hand and robot data.",
+      "summary": "Researching pretraining, long-horizon modeling, and generalization for embodied world models, spanning memory systems, agent-based and in-context-learning World Action Models, and data infrastructure for egocentric human-hand and robot data, with large-scale training on an A800 cluster.",
       "emphasis": [
         "agent-based World Action Model framework",
         "in-context-learning WAM system",
@@ -96,6 +96,7 @@
         "zero-shot generalization",
         "embodied memory system",
         "world-model pretraining",
+        "A800 cluster",
         "data-validation",
         "cleaning pipelines"
       ],
@@ -105,6 +106,7 @@
         "Contributed to an agent-based World Action Model framework that equips the WAM with zero-shot generalization capability.",
         "Contributed to an in-context-learning WAM system: by aligning the visual representations of egocentric human-hand and robot data, the model learns to transfer manipulation capabilities from human demonstrations to robot execution.",
         "Investigated how to jointly incorporate egocentric human-hand and robot data into world-model pretraining to improve pretraining performance.",
+        "Trained world models and other large models on an A800 cluster, and used B200s to rapidly validate data processing, multi-source data mixing, and training configurations.",
         "Built separate data-validation and cleaning pipelines for egocentric human-hand and robot data, deeply integrating both into the company's existing data-processing workflow."
       ]
     },

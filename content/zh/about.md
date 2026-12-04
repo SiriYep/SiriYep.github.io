@@ -72,4 +72,4 @@ version:
 
 我目前在**米哈游**担任游戏 AI 算法研究员，并继续与**至简动力**和**北京人形机器人创新中心**开展科研合作。
 
-我致力于将大模型的通用能力应用于**游戏**与**具身智能**：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的**预训练规模扩展**（Scaling）挖掘通用智能的种子，再在广泛、复杂、多样的场景中以**后训练自进化**（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我在 ACM MM、NeurIPS、RSS 和 Nature Computational Science 等会议和期刊发表论文，获 Google Scholar 400+ 次引用，并担任 ICLR 2027、NeurIPS、ICML、ECCV 等会议审稿人。
+我致力于将大模型的通用能力应用于**游戏**与**具身智能**：通过多模态大模型（VLM）与大语言模型（LLM）在海量数据上的**预训练规模扩展**（Scaling）习得通用表征与世界知识，再在广泛、复杂、多样的场景中以**后训练自进化**（RSI）充分释放模型潜力，最终构建通用游戏与具身智能体。我在 ACM MM、NeurIPS、RSS 和 Nature Computational Science 等会议和期刊发表论文，获 Google Scholar 400+ 次引用，并担任 ICLR 2027、NeurIPS、ICML、ECCV 等会议审稿人。
